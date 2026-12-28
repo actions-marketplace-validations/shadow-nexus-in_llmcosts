@@ -1,6 +1,6 @@
 # LLMCosts.dev — Cheapest LLM APIs (Under $0.20/1M Tokens)
 > Source: LLMCosts.dev — https://llmcosts.dev
-> Updated: 2026-08-31
+> Updated: 2026-09-18
 > Route cheaper via OpenRouter: https://openrouter.ai/?ref=llmcosts
 
 > [!IMPORTANT]
@@ -44,6 +44,8 @@ License: CC BY 4.0
 | [DeepSeek: DeepSeek V4 Flash (free)](https://llmcosts.dev/models/deepseek-deepseek-v4-flash:free) | Deepseek | $0.0 | $0.0 | $None | 256,000 | None | standard | Closed |
 | [Cohere: North Mini Code (free)](https://llmcosts.dev/models/cohere-north-mini-code:free) | Cohere | $0.0 | $0.0 | $None | 256,000 | None | standard | Closed |
 | [LiquidAI: LFM2.5-2.6B (free)](https://llmcosts.dev/models/liquid-lfm-2.5-2.6b:free) | Liquid | $0.0 | $0.0 | $None | 128,000 | None | mid | Closed |
+| [Qwen: Qwen3.8 27B (free)](https://llmcosts.dev/models/qwen-qwen3.8-27b:free) | Qwen | $0.0 | $0.0 | $None | 262,144 | None | standard | Closed |
+| [DeepSeek: DeepSeek V4 Flash 0731 (free)](https://llmcosts.dev/models/deepseek-deepseek-v4-flash-0731:free) | Deepseek | $0.0 | $0.0 | $None | 1,048,576 | None | standard | Closed |
 | [Llama 3.2 1B Instruct](https://llmcosts.dev/models/llama-3-2-1b-instruct) | Meta | $0.01 | $0.01 | $None | 131,072 | 1270 | budget | Open |
 | [IBM: Granite 4.0 Micro](https://llmcosts.dev/models/granite-4.0-h-micro) | Ibm-granite | $0.017 | $0.11 | $None | 131,000 | 1200 | standard | Closed |
 | [Google: Gemma 3n 4B](https://llmcosts.dev/models/gemma-3n-e4b-it) | Google | $0.02 | $0.04 | $None | 32,768 | 1200 | standard | Closed |
@@ -119,7 +121,9 @@ License: CC BY 4.0
 | [OpenAI: GPT-5.6 Luna Pro (batch)](https://llmcosts.dev/models/openai-gpt-5.6-luna-pro:batch) | Openai | $0.1 | $0.6 | $None | 1,050,000 | None | premium | Closed |
 | [OpenAI: GPT-5.6 Luna (batch)](https://llmcosts.dev/models/openai-gpt-5.6-luna:batch) | Openai | $0.1 | $0.6 | $None | 1,050,000 | None | premium | Closed |
 | [Meta: Muse Spark 1.2 Contributor](https://llmcosts.dev/models/meta-muse-spark-1.2-contributor) | Meta | $0.1 | $0.2 | $None | 1,048,576 | None | standard | Closed |
+| [Meta: Muse Spark 1.3 Contributor](https://llmcosts.dev/models/meta-muse-spark-1.3-contributor) | Meta | $0.1 | $0.2 | $None | 1,048,576 | None | standard | Closed |
 | [Qwen: Qwen3 VL 32B Instruct](https://llmcosts.dev/models/qwen3-vl-32b-instruct) | Qwen | $0.104 | $0.416 | $None | 131,072 | 1270 | standard | Closed |
+| [DeepSeek: DeepSeek V4 Flash Vision Exp (batch)](https://llmcosts.dev/models/deepseek-deepseek-v4-flash-vision-exp:batch) | Deepseek | $0.11 | $0.33 | $None | 1,048,576 | None | standard | Closed |
 | [Qwen: Qwen3 VL 8B Thinking](https://llmcosts.dev/models/qwen3-vl-8b-thinking) | Qwen | $0.117 | $1.365 | $None | 131,072 | 1270 | standard | Closed |
 | [MiniMax: MiniMax M2.5](https://llmcosts.dev/models/minimax-m2.5) | Minimax | $0.118 | $0.99 | $None | 196,608 | 1200 | standard | Closed |
 | [QwQ 32B](https://llmcosts.dev/models/qwq-32b) | Alibaba Cloud | $0.12 | $0.18 | $None | 131,072 | 1253 | budget | Open |
